@@ -1,0 +1,33 @@
+|| Topics | | Assignments |
+|:---:|---|---|---|
+|01/14| [Introduction]() | | |
+|01/19| Martin Luther King day | | |
+|01/21| [Language models]() | | [quiz 1]() |
+|01/26| [Smoothing, interpolation, backoff]() | | |
+|01/28| [Segmentation]() | | [quiz 2]() |
+|02/02| [Dynamic programming]() | | [hw 1]() |
+|02/04| [Hidden Markov model]() | | [quiz 3]() |
+|02/09| [Viterbi algorithm]() | | |
+|02/11| [Baum-Welch algorithm]() | | [quiz 4]() | 
+|02/16| [Part-of-speech tagging]() | | [hw 2]() |
+|02/18| [Vector space model]() |  | [quiz 5]() | 
+|02/23| [Logistic regression]() | | | 
+|02/25| [Maximum entropy model]() | ||
+|03/02| [Review session]() | | |
+|03/04| **Midterm exam** | ||
+|03/09| Spring break | | |
+|03/11| Spring break | | |
+|03/16| [Midterm review]() | ||
+|03/18| [Perceptron]() | []() | [quiz 6]() |
+|03/23| [Regularization]() | | |
+|03/25| [Voting and averaging]() | | [quiz 7]() |
+|03/30| [Parameter optimization]() | | [hw 3]() |
+|04/01| [Vector similarities]() | []() | [quiz 8]() |
+|04/06| [_k_-Nearest neighbor Algorithm]() | |  |
+|04/08| [_k_-Menas algorithm]() | |[quiz 9]()|
+|04/13| [Document categorization]() | | [hw 4]() |
+|04/15| [Distributional semantics]() | | [quiz 10]() |
+|04/20| [Latent semantic analysis]() | ||
+|04/22| [Guest lecture]()  | ||
+|04/27| [Review session]() | | |
+|##/##| **Final exam** | ||
