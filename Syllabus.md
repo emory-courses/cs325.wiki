@@ -12,7 +12,7 @@
 
 * [Speech and Language Processing (2nd Edition)](http://www.cs.colorado.edu/~martin/slp2.html), Jurafsky and Martin.
 * [Introduction to Information Retrieval](http://informationretrieval.org), Manning, Raghavan, Schütze.
-* [A Course in Machine Learning](http://ciml.info), Daumé III.
+* [Course in Machine Learning](http://ciml.info), Daumé III.
 
 ## Grading
 
