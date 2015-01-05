@@ -30,4 +30,4 @@
 |04/20| [Latent semantic analysis]() | ||
 |04/22| [Guest lecture]()  | ||
 |04/27| [Review session]() | | |
-|##/##| **Final exam** | ||
+|05/01| **Final exam** | ||
