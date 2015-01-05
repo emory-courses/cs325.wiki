@@ -3,19 +3,10 @@
 * Class hours and location: MW 1:00 - 2:15, MSC W201.
 * Prerequisites: CS 171.
 
-## Instructor
-
-* [Jinho Choi](http://mathcs.emory.edu/~choi).
-* Office hours and location: TR 1:00 - 3:00, MSC E414.
-
-## Teaching Assistants
-
-* Safoora Yousefi:
- * Email: safoora.yousefi@emory.edu.
- * Office hours and location: TBA, MSC N414.
-* Liqi Shu:
- * Email: liqi.shu@emory.edu.
- * Office hours and location: TBA.
+## Office Hours
+* [Jinho Choi](http://mathcs.emory.edu/~choi): TR 1:00 - 3:00, MSC E414.
+* Safoora Yousefi: TBA, MSC N414.
+* Liqi Shu: TBA.
 
 ## Textbook
 
