@@ -5,7 +5,7 @@
 
 ## Office Hours
 * [Jinho Choi](http://mathcs.emory.edu/~choi): TR 1:00 - 3:00, MSC E414.
-* Safoora Yousefi: TBA, MSC N414.
+* Safoora Yousefi: TR 12:00 - 13:00, MSC N414.
 * Liqi Shu: TBA.
 
 ## Textbook
