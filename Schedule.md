@@ -24,7 +24,7 @@
 |03/30| [Parameter optimization]() | | [hw 3]() |
 |04/01| [Vector similarities]() | []() | [quiz 8]() |
 |04/06| [_k_-Nearest neighbor Algorithm]() | |  |
-|04/08| [_k_-Menas algorithm]() | |[quiz 9]()|
+|04/08| [_k_-Means algorithm]() | |[quiz 9]()|
 |04/13| [Document categorization]() | | [hw 4]() |
 |04/15| [Distributional semantics]() | | [quiz 10]() |
 |04/20| [Latent semantic analysis]() | ||
