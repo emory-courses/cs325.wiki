@@ -1,8 +1,8 @@
 || Topics | | Assignments |
 |:---:|---|---|---|
-|01/14| [Introduction]() | [ex](Getting-Started) | |
+|01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs325/slides/introduction.pdf) | [ex](Getting-Started) | |
 |01/19| Martin Luther King day | | |
-|01/21| [Language models]() | | [quiz 1]() |
+|01/21| [Maximum Likelihood]() | | [quiz 1]() |
 |01/26| [Smoothing, interpolation, backoff]() | | |
 |01/28| [Segmentation]() | | [quiz 2]() |
 |02/02| [Dynamic programming]() | | [hw 1]() |
