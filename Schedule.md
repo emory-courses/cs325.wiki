@@ -8,7 +8,7 @@
 |02/02| [Dynamic programming]() | | [hw 1]() |
 |02/04| [Hidden Markov model]() | | [quiz 3]() |
 |02/09| [Viterbi algorithm]() | | |
-|02/11| [Baum-Welch algorithm]() | | [quiz 4]() | 
+|02/11| [Expectation-Minimization algorithm]() | | [quiz 4]() | 
 |02/16| [Part-of-speech tagging]() | | [hw 2]() |
 |02/18| [Vector space model]() |  | [quiz 5]() | 
 |02/23| [Logistic regression]() | | | 
