@@ -26,7 +26,7 @@
  * `@param word2` the second word following `word1`.
  * `@param count` the count to be added.
 * Create a method `getLikelihood`.
- * `@return` the likelihood of the `word1` and `word2` sequence if exists; otherwise, `0`.
+ * `@return` the likelihood of the `word1` and `word2` sequence.
  * `@param word1` the first word.
  * `@param word2` the second word following `word1`.
 * Create a method `resetLikelihoods`.
