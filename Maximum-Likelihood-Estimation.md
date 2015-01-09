@@ -6,8 +6,11 @@
 
 ## Unigram
 
-* Create a package [`ngrams`](../../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams).
-* Create a class [`Unigram`](../../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/Unigram.java) under `ngrams`.
+https://github.com/emory-courses/tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams
+https://github.com/emory-courses/cs325/tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams
+
+* Create a package [`ngrams`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams).
+* Create a class [`Unigram`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/Unigram.java) under `ngrams`.
 * Create a method `add`.
  * Increments the `count` of the `word`.
  * `@param word` the word to be added.
