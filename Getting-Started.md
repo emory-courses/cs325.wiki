@@ -14,18 +14,18 @@
 * Create a class [`MathUtils`](../blob/master/src/main/java/edu/emory/mathcs/cs325/utils/MathUtils.java) by right-clicking `{utils} -> New -> Class`.
 * Add the following methods to the `MathUtils` class:
 ```
-static public int getMiddleIndex(int beginIndex, int endIndex)
+static public double divide(int numerator, int denominator)
 {
-    return beginIndex + (endIndex - beginIndex) / 2;
+    return (double)numerator / denominator;
 }
 	
 static public void main(String[] args)
 {
-    System.out.println(getMiddleIndex(0, 10));
+    System.out.println(divide(1, 2));
 }
 ```
 * Run the program by choosing `Run -> Run`.
-* If you see `5` on the console, your program is successfully run.
+* If you see `0.5` on the console, your program is successfully run.
 
 ## JUnit Test
 
@@ -36,9 +36,9 @@ static public void main(String[] args)
  * Make sure to include the [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html) annotation.
 ```
 @Test
-public void getMiddleIndexTest()
+public void divideTest()
 {
-    assertEquals(MathUtils.getMiddleIndex(0, 10), 5);
+    assertEquals(MathUtils.divide(1, 2), 0.5, 0);
 }
 ```
 * Run the test by choosing `Run -> Run`.
