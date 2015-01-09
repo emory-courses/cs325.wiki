@@ -1,7 +1,7 @@
 ## Unigram
 
-* Create a package [`ngrams`](../blob/master/src/main/java/edu/emory/mathcs/cs325/ngrams).
-* Create a class [`Unigram`](../blob/master/src/main/java/edu/emory/mathcs/cs325/ngrams/Unigram.java) under `ngrams`.
+* Create a package [`ngrams`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams).
+* Create a class [`Unigram`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/Unigram.java) under `ngrams`.
 * Create a method `add`.
  * Increments the `count` of the `word`.
  * `@param word` the word to be added.
@@ -38,14 +38,9 @@
  * `@return` the list of (word, likelihood) pairs sorted in descending order whose words follow `word`.
  * `@param word` the first word.
 
-## Unit Test
+## Unit Tests
 
-../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams
-https://github.com/emory-courses/cs325/blob/master/src/test/java/edu/emory/mathcs/cs325/ngrams/UnigramTest.java
-
-* Test `Unigram` and `Bigram` using the following unit tests.
- * [`UnigramTest`]().
- * [`BigramTest`]().
-
-
+* Assess `Unigram` and `Bigram` using the following tests.
+ * [`UnigramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/UnigramTest.java), [`BigramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/BigramTest.java).
+ * See [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html), [`Assert`](http://junit.sourceforge.net/javadoc/org/junit/Assert.html).
 
