@@ -1,7 +1,7 @@
 ## Unigram
 
-* Create a package [`ngrams`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams).
-* Create a class [`Unigram`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/Unigram.java) under `ngrams`.
+* Create a package [`ngrams`](../blob/master/src/main/java/edu/emory/mathcs/cs325/ngrams).
+* Create a class [`Unigram`](../blob/master/src/main/java/edu/emory/mathcs/cs325/ngrams/Unigram.java) under `ngrams`.
 * Create a method `add`.
  * Increments the `count` of the `word`.
  * `@param word` the word to be added.
@@ -13,7 +13,6 @@
  * Resets all likelihoods using the count map and the total count.
 * Create a method `getMaximumLikelihood`.
  * `@return` the (word, likelihood) pair whose likelihood is the highest if exists; otherwise, `null`.
- * `@see` [`StringDoublePair`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/StringDoublePair.java).
 * Create a method `toSortedList`.
  * `@return` the list of (word, likelihood) pairs sorted in descending order.
  * `@see` [`StringDoublePair`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/StringDoublePair.java).
@@ -41,8 +40,12 @@
 
 ## Unit Test
 
-* Test `Unigram` and `Bigram` using 
+../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams
+https://github.com/emory-courses/cs325/blob/master/src/test/java/edu/emory/mathcs/cs325/ngrams/UnigramTest.java
 
+* Test `Unigram` and `Bigram` using the following unit tests.
+ * [`UnigramTest`]().
+ * [`BigramTest`]().
 
 
 
