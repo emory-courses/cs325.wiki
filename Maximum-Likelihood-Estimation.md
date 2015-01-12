@@ -6,15 +6,15 @@
  * Increments the `count` of the `word`.
  * `@param word` the word to be added.
  * `@param count` the count to be incremented.
-* Create a method `getLikelihood`.
- * `@return` the likelihood of the `word`.
- * `@param word` the word to get the likelihood for.
-* Create a method `resetLikelihoods`.
- * Resets all likelihoods using the count map and the total count.
-* Create a method `getMaximumLikelihood`.
- * `@return` the (word, likelihood) pair whose likelihood is the highest if exists; otherwise, `null`.
+* Create a method `getMLE`.
+ * `@return` the MLE of the `word`.
+ * `@param word` the word to get the MLE for.
+* Create a method `resetMLEs`.
+ * Resets all MLEs using the count map and the total count.
+* Create a method `getBest`.
+ * `@return` the (word, MLE) pair whose likelihood is the highest if exists; otherwise, `null`.
 * Create a method `toSortedList`.
- * `@return` the list of (word, likelihood) pairs sorted in descending order.
+ * `@return` the list of (word, MLE) pairs sorted in descending order.
  * `@see` [`StringDoublePair`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/StringDoublePair.java).
 
 ## Bigram
@@ -25,22 +25,39 @@
  * `@param word1` the first word.
  * `@param word2` the second word following `word1`.
  * `@param count` the count to be added.
-* Create a method `getLikelihood`.
- * `@return` the likelihood of the `word1` and `word2` sequence.
+* Create a method `getMLE`.
+ * `@return` the MLE of the `word1` and `word2` sequence.
  * `@param word1` the first word.
  * `@param word2` the second word following `word1`.
-* Create a method `resetLikelihoods`.
+* Create a method `resetMLEs`.
  * Resets all likelihoods using the unigram map.
-* Create a method `getMaximumLikelihood`.
- * `@return` the (word, likelihood) pair whose likelihood is the highest among words following `word` if exists; otherwise, `null`.
+* Create a method `getBest`.
+ * `@return` the (word, MLE) pair whose likelihood is the highest among words following `word` if exists; otherwise, `null`.
  * `@param word` the first word.
 * Create a method `toSortedList`.
- * `@return` the list of (word, likelihood) pairs sorted in descending order whose words follow `word`.
+ * `@return` the list of (word, MLE) pairs sorted in descending order whose words follow `word`.
  * `@param word` the first word.
 
 ## Unit Tests
 
 * Assess `Unigram` and `Bigram` using the following tests.
- * [`UnigramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/UnigramTest.java), [`BigramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/BigramTest.java).
- * See [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html), [`Assert`](http://junit.sourceforge.net/javadoc/org/junit/Assert.html).
+ * Reference: [`Assert`](http://junit.sourceforge.net/javadoc/org/junit/Assert.html), [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html).
+ * [`NgramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/NgramTest.java).
 
+## Quiz 1
+
+* Download the [unigram](http://mathcs.emory.edu/~choi/courses/cs325/dat/1grams.txt) and [bigram](http://mathcs.emory.edu/~choi/courses/cs325/dat/2grams.txt) data.
+* Complete the following code to estimate _P_(`w[0]`, ..., `w[6]`).  
+* Submit a short report explaining how you derive this estimation.
+```
+Unigram unigram = new Unigram();
+Bigram bigram = new Bigram();
+
+IOUtils.readUnigrams(unigram, new FileInputStream("1grams.txt"));
+IOUtils.readBigrams (bigram , new FileInputStream("2grams.txt"));
+		
+String[] w = {"he","came","to","my","school","to","study"};
+double p = 1;
+// to be filled.	
+System.out.println(p);
+```
