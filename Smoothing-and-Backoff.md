@@ -1,23 +1,26 @@
 ## Smoothing Interface
 
 * Create a package [`ngrams/smoothing`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/smoothing).
+* Create an interface [`ISmoothing`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/smoothing/ISmoothing.java) under `smoothing`.
+* Create an abstract method `getMLEMap`. 
+ * `@return` the map whose keys and values are the words and their MLEs.
+ * `@param countMap` a map whose keys and values are the words and their counts.
+ * `@param totalCounts` the total count of all words.
+* Create an abstract method `getUnseenMLE`. 
+ * `@return` the MLE of unseen word.
+* Create an abstract method `createInstance`.
+ * `@return` a new smoothing instance.
 
+01234567890123456789012345678901234567890123456789012345678901234567890
 
 ## Laplace Smoothing
 
-* Create a package [`ngrams/smoothing`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/smoothing).
-* Create a class [`Unigram`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/Unigram.java) under `ngrams`.
-* Create a method `add`.
- * Increments the `count` of the `word`.
- * `@param word` the word to be added.
- * `@param count` the count to be incremented.
-* Create a method `getMLE`.
- * `@return` the MLE of the `word`.
- * `@param word` the word to get the MLE for.
-* Create a method `resetMLEs`.
- * Resets all MLEs using the count map and the total count.
-* Create a method `getBest`.
- * `@return` the (word, MLE) pair whose likelihood is the highest if exists; otherwise, `null`.
-* Create a method `toSortedList`.
- * `@return` the list of (word, MLE) pairs sorted in descending order.
- * `@see` [`StringDoublePair`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/StringDoublePair.java).
+* Create a class [`LaplaceSmoothing`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/smoothing/LaplaceSmoothing.java) under `smoothing`.
+* Create a constructor.
+ * Initialize the prior of Laplace smoothing.
+ * `@param` prior the prior.
+* Override the method `getMLEMap`.
+ * Apply [Laplace smoothing](http://en.wikipedia.org/wiki/Additive_smoothing) and save the MLE for unseen word.
+* Override the method `getUnseenMLE`.
+ * `@return` the MLE of unseen word measured by `getMLEMap`.
+* Override the method `createInstance`.
