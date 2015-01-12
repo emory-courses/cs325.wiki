@@ -16,6 +16,8 @@
 * Create a method `toSortedList`.
  * `@return` the list of (word, MLE) pairs sorted in descending order.
  * `@see` [`StringDoublePair`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/StringDoublePair.java).
+* References:
+ * [`HashMap`](http://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html).
 
 ## Bigram
 
@@ -41,8 +43,9 @@
 ## Unit Tests
 
 * Assess `Unigram` and `Bigram` using the following tests.
- * Reference: [`Assert`](http://junit.sourceforge.net/javadoc/org/junit/Assert.html), [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html).
  * [`NgramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/NgramTest.java).
+* References:
+ * [`Assert`](http://junit.sourceforge.net/javadoc/org/junit/Assert.html), [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html).
 
 ## Quiz
 
@@ -58,6 +61,8 @@ IOUtils.readBigrams (bigram , new FileInputStream("2grams.txt"));
 		
 String[] w = {"he","came","to","my","school","to","study"};
 double p = 1;
+
 // to be filled.	
+
 System.out.println(p);
 ```
