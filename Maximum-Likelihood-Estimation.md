@@ -44,7 +44,7 @@
  * Reference: [`Assert`](http://junit.sourceforge.net/javadoc/org/junit/Assert.html), [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html).
  * [`NgramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/NgramTest.java).
 
-## Quiz 1
+## Quiz
 
 * Download the [unigram](http://mathcs.emory.edu/~choi/courses/cs325/dat/1grams.txt) and [bigram](http://mathcs.emory.edu/~choi/courses/cs325/dat/2grams.txt) data.
 * Complete the following code to estimate _P_(`w[0]`, ..., `w[6]`).  
