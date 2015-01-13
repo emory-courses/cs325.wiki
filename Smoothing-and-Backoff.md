@@ -2,16 +2,13 @@
 
 * Create a package [`ngrams/smoothing`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/smoothing).
 * Create an interface [`ISmoothing`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/smoothing/ISmoothing.java) under `smoothing`.
-* Create an abstract method `getMLEMap`. 
- * `@return` the map whose keys and values are the words and their MLEs.
- * `@param countMap` a map whose keys and values are the words and their counts.
- * `@param totalCounts` the total count of all words.
+* Create an abstract method `estimateMaximumLikelihoods`. 
+ * `@return` the map whose keys and values are the words and their likelihoods.
+ * `@param unigram` the unigram consisting of words and their counts.
 * Create an abstract method `getUnseenMLE`. 
  * `@return` the MLE of unseen word.
 * Create an abstract method `createInstance`.
  * `@return` a new smoothing instance.
-
-01234567890123456789012345678901234567890123456789012345678901234567890
 
 ## Laplace Smoothing
 
