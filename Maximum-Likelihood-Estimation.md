@@ -6,16 +6,20 @@
  * Increments the `count` of the `word`.
  * `@param word` the word to be added.
  * `@param count` the count to be incremented.
-* Create a method `getMLE`.
- * `@return` the MLE of the `word`.
+* Create a method `getLikelihood`.
+ * `@return` the likelihood of the `word`.
  * `@param word` the word to get the MLE for.
-* Create a method `resetMLEs`.
- * Resets all MLEs using the count map and the total count.
+* Create a method `estimateMaximumLikelihoods`.
+ * Estimates the maximum likelihoods of all words.
 * Create a method `getBest`.
- * `@return` the (word, MLE) pair whose likelihood is the highest if exists; otherwise, `null`.
+ * `@return` the (word, likelihood) pair whose likelihood is the highest if exists; otherwise, `null`.
 * Create a method `toSortedList`.
- * `@return` the list of (word, MLE) pairs sorted in descending order.
+ * `@return` the list of (word, likelihood) pairs sorted in descending order.
  * `@see` [`StringDoublePair`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/StringDoublePair.java).
+* Create a method `getTotalCount`.
+ * `@return` the total count of all unigrams.
+* Create a method `getCountMap`.
+ * `@return` the map whose keys and values are the words and their counts.
 * References:
  * [`HashMap`](http://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html).
 
@@ -27,18 +31,20 @@
  * `@param word1` the first word.
  * `@param word2` the second word following `word1`.
  * `@param count` the count to be added.
-* Create a method `getMLE`.
- * `@return` the MLE of the `word1` and `word2` sequence.
+* Create a method `getLikelihood`.
+ * `@return` the likelihood of the `word1` and `word2` sequence.
  * `@param word1` the first word.
  * `@param word2` the second word following `word1`.
-* Create a method `resetMLEs`.
- * Resets all likelihoods using the unigram map.
+* Create a method `estimateMaximumLikelihoods`.
+ * Estimates the maximum likelihoods of all bigrams.
 * Create a method `getBest`.
- * `@return` the (word, MLE) pair whose likelihood is the highest among words following `word` if exists; otherwise, `null`.
+ * `@return` the (word, likelihood) pair whose likelihood is the highest among words following `word` if exists; otherwise, `null`.
  * `@param word` the first word.
 * Create a method `toSortedList`.
- * `@return` the list of (word, MLE) pairs sorted in descending order whose words follow `word`.
+ * `@return` the list of (word, likelihood) pairs sorted in descending order whose words follow `word`.
  * `@param word` the first word.
+* Create a method `getUnigramMap`.
+ * `@return` the map whose keys and values are words and their unigram maps.
 
 ## Unit Tests
 
