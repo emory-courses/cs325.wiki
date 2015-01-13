@@ -20,6 +20,8 @@
  * `@return` the total count of all unigrams.
 * Create a method `getCountMap`.
  * `@return` the map whose keys and values are the words and their counts.
+* Create a method `setLikelihoodMap`.
+ * Assigns the likelihood map to this unigram.
 * References:
  * [`HashMap`](http://docs.oracle.com/javase/8/docs/api/java/util/HashMap.html).
 
