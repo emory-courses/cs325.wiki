@@ -49,3 +49,10 @@ public void divideTest()
 * Login to `lab0z.mathcs.emory.edu`.
 * Create a directory `quiz0` under the `cs325` directory.
 * Put `MathUtils.java` and `MathUtilsTest.java` under `cs325/quiz0`.
+* If you are using a Windows machine with no command-line tools:
+ * Use an FTP client (e.g., [FileZilla](https://filezilla-project.org)) to upload your files.
+* If you are using a Mac/Linux machine:
+ * Run the following command (replace `yourID` with your `mathcs` ID).
+```
+rsync -avc MathUtils.java MathUtilsTest.java yourID@lab0z.mathcs.emory.edu:~yourID/cs325/quiz0/
+```
