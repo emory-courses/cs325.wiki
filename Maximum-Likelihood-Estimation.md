@@ -61,6 +61,7 @@
 * Download the [unigram](http://mathcs.emory.edu/~choi/courses/cs325/dat/1grams.txt) and [bigram](http://mathcs.emory.edu/~choi/courses/cs325/dat/2grams.txt) data.
 * Complete the following code to estimate _P_(`w[0]`, ..., `w[6]`).  
 * Submit a short report explaining how you derive this estimation.
+* References: [`IOUtils`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/IOUtils.java)
 ```
 Unigram unigram = new Unigram();
 Bigram bigram = new Bigram();
