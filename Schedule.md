@@ -1,8 +1,8 @@
 || Topics | | Assignments |
 |:---:|---|---|---|
-|01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs325/slides/introduction.pdf) | [ex](Getting-Started) | [quiz0](Getting-Started) |
+|01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs325/slides/introduction.pdf) | [ex](Getting-Started) | [quiz0](Getting-Started#quiz) |
 |01/19| Martin Luther King day | | |
-|01/21| [Maximum likelihood estimation](http://mathcs.emory.edu/~choi/courses/cs325/slides/maximum_likelihood_estimation.pdf) | [ex](Maximum-Likelihood-Estimation) | [quiz 1](Maximum-Likelihood-Estimation) |
+|01/21| [Maximum likelihood estimation](http://mathcs.emory.edu/~choi/courses/cs325/slides/maximum_likelihood_estimation.pdf) | [ex](Maximum-Likelihood-Estimation) | [quiz 1](Maximum-Likelihood-Estimation#quiz) |
 |01/26| [Smoothing, backoff, interpolation]() | | |
 |01/28| [Word segmentation]() | | [quiz 2]() |
 |02/02| [Dynamic programming]() | | [hw 1]() |
