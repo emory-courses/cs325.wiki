@@ -3,7 +3,7 @@
 |01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs325/slides/introduction.pdf) | [ex](Getting-Started) | [quiz0](Getting-Started#quiz) |
 |01/19| Martin Luther King day | | |
 |01/21| [Maximum likelihood estimation](http://mathcs.emory.edu/~choi/courses/cs325/slides/maximum_likelihood_estimation.pdf) | [ex](Maximum-Likelihood-Estimation) | [quiz 1](Maximum-Likelihood-Estimation#quiz) |
-|01/26| [Smoothing]() | | |
+|01/26| [Smoothing](Smoothing) | | |
 |01/28| [Backoff and Interpolation]() | | [quiz 2]() |
 |02/02| [Word segmentation]() | | [hw 1]() |
 |02/04| [Hidden Markov model]() | | [quiz 3]() |
