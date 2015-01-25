@@ -49,10 +49,8 @@
 
 ## Unit Tests
 
-* Assess `Unigram` and `Bigram` using:
- * [`NgramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/NgramTest.java).
-* References:
- * [`Assert`](http://junit.sourceforge.net/javadoc/org/junit/Assert.html), [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html).
+* Assess `Unigram` and `Bigram` using: [`NgramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/NgramTest.java).
+* References: [`Assert`](http://junit.sourceforge.net/javadoc/org/junit/Assert.html), [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html).
 
 ## Quiz
 
