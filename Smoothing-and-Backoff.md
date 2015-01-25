@@ -13,16 +13,21 @@
 * Create an abstract method `createInstance`.
  * `@return` a new smoothing instance.
 
-## Laplace Smoothing
+## Laplace and Discount Smoothing
 
-* Create a class [`LaplaceSmoothing`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/smoothing/LaplaceSmoothing.java) under `smoothing`.
+* Create classes [`LaplaceSmoothing`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/smoothing/LaplaceSmoothing.java) and [`DiscountSmoothing`](../tree/master/src/main/java/edu/emory/mathcs/cs325/ngrams/smoothing/DiscountSmoothing.java) under `smoothing`.
+ * Implement `ISmoothing`.
 * Create a constructor.
- * Initialize the prior of Laplace smoothing.
+ * Initialize the smoothing prior.
  * `@param alpha` the prior.
-* Override two methods `estimateMaximumLikelihoods`.
- * Apply [Laplace smoothing](http://en.wikipedia.org/wiki/Additive_smoothing) for `unigram` and `bigram`.
+* Override the methods `estimateMaximumLikelihoods`.
+ * Apply each smoothing for `unigram` and `bigram`.
  * Save the likelihood of unseen words.
 * Override the method `getUnseenLikelihood`.
  * `@return` the likelihood of unseen words saved by `estimateMaximumLikelihoods`.
 * Override the method `createInstance`.
 
+## Unit Tests
+
+* Assess `LaplaceSmoothing` and `DiscountSmoothing` using:
+ * [`SmoothingTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/SmoothingTest.java).
