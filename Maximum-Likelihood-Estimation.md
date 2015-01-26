@@ -47,7 +47,7 @@
 * Create a method `getUnigramMap`.
  * `@return` the map whose keys and values are words and their unigram maps.
 
-## Unit Tests
+## Evaluation
 
 * Assess `Unigram` and `Bigram` using: [`NgramTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/NgramTest.java).
 * References: [`Assert`](http://junit.sourceforge.net/javadoc/org/junit/Assert.html), [`@Test`](http://junit.sourceforge.net/javadoc/org/junit/Test.html).
