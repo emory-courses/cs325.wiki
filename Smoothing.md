@@ -27,7 +27,7 @@
  * `@return` the likelihood of unseen words saved by `estimateMaximumLikelihoods`.
 * Override the method `createInstance`.
 
-## Unit Tests
+## Evaluation
 
 * Assess `LaplaceSmoothing` and `DiscountSmoothing` using:
  * [`SmoothingTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/ngrams/SmoothingTest.java).
