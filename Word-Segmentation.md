@@ -20,8 +20,8 @@
 
 ## Evaluation
 
-* Assess `Segment` using: [`SegmentTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/segment/Segment.java).
+* Assess `Segment` using: [`SegmentTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/segment/SegmentTest.java).
 
 ## Quiz 2
 
-* Run [`SegmentTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/segment/Segment.java) using the `unigramWeight` of `0.5` instead.  What are the new sequences and their maximum likelihoods?  Explain why the results change.
+* Run [`SegmentTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/segment/SegmentTest.java) using the `unigramWeight` of `0.5` instead.  What are the new sequences and their maximum likelihoods?  Explain why the results change.
