@@ -3,8 +3,8 @@
 |01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs325/slides/introduction.pdf) | [ex](Getting-Started) | [quiz0](Getting-Started#quiz) |
 |01/19| Martin Luther King day | | |
 |01/21| [Maximum likelihood estimation](http://mathcs.emory.edu/~choi/courses/cs325/slides/maximum_likelihood_estimation.pdf) | [ex](Maximum-Likelihood-Estimation) | [quiz 1](Maximum-Likelihood-Estimation#quiz) |
-|01/26| [Smoothing, Backoff, Interpolation](http://mathcs.emory.edu/~choi/courses/cs325/slides/smoothing_backoff_interpolation.pdf) | [ex](Smoothing-backoff-interpolation) | |
-|01/28| [Word segmentation]() | | [quiz 2]() |
+|01/26| [Smoothing, Backoff, Interpolation](http://mathcs.emory.edu/~choi/courses/cs325/slides/smoothing_backoff_interpolation.pdf) | [ex](Smoothing,-Backoff,-Interpolation) | |
+|01/28| [Word segmentation]() | [ex](Word-Segmentation) | [quiz 2](Word-Segmentation#quiz) |
 |02/02| [Word segmentation]() | | [hw 1]() |
 |02/04| [Hidden Markov model]() | | [quiz 3]() |
 |02/09| [Viterbi algorithm]() | | |
