@@ -12,7 +12,7 @@
 ## Segment
 
 * Create a class [`Segment`](../tree/master/src/main/java/edu/emory/mathcs/cs325/segment/Segment.java) under `segment`.
- * Implement `AbstractSegment`.
+ * Extend `AbstractSegment`.
 * Create a constructor.
  * `@param model` a language model.
 * Override the `segment` method.
