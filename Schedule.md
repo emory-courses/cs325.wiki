@@ -6,7 +6,7 @@
 |01/26| [Smoothing, Backoff, Interpolation](http://mathcs.emory.edu/~choi/courses/cs325/slides/smoothing_backoff_interpolation.pdf) | [ex](Smoothing,-Backoff,-Interpolation) | |
 |01/28| [Word segmentation](http://mathcs.emory.edu/~choi/courses/cs325/slides/word_segmentation.pdf) | [ex](Word-Segmentation) | [quiz 2](Word-Segmentation#quiz) |
 |02/02| [N-gram applications](http://mathcs.emory.edu/~choi/courses/cs325/slides/ngram_applications.pdf) | | [hw 1](Homework-1) |
-|02/04| [Supervised learning]() | | [quiz 3]() |
+|02/04| [Supervised learning]() | | [quiz 3](Naive-Bayes-Classifier) |
 |02/09| [Hidden Markov model]() | | |
 |02/11| [Viterbi algorithm]() | | [quiz 4]() | 
 |02/16| [Part-of-speech tagging]() | | [hw 2]() |
