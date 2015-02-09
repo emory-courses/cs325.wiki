@@ -28,4 +28,4 @@
 
 ## Unit Test
 
-* Test your decoding strategies using [`TaggerTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/tagger/TaggerTest.java)
+* Test your decoding strategies using [`TaggerTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/tagger/TaggerTest.java).
