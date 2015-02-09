@@ -22,7 +22,7 @@
 
 ## Greedy, Exhaustive, Top, Beam Tagger
 
-* Create classes [`GreedyTagger`](../tree/master/src/main/java/edu/emory/mathcs/cs325/tagger/GreedyTagger.java).
+* Create classes [`GreedyTagger`](../tree/master/src/main/java/edu/emory/mathcs/cs325/tagger/GreedyTagger.java), [`ExhaustiveTagger`](../tree/master/src/main/java/edu/emory/mathcs/cs325/tagger/ExhaustiveTagger.java), [`TopTagger`](../tree/master/src/main/java/edu/emory/mathcs/cs325/tagger/TopTagger.java), and [`BeamTagger`](../tree/master/src/main/java/edu/emory/mathcs/cs325/tagger/BeamTagger.java).
 * Override the `decode` methods using greedy, exhaustive, top, and beam decoding strategies.
 * Reference: [`DSUtils`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/DSUtils.java).
 
