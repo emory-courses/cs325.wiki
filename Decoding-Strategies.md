@@ -24,4 +24,8 @@
 
 * Create classes [`GreedyTagger`](../tree/master/src/main/java/edu/emory/mathcs/cs325/tagger/GreedyTagger.java).
 * Override the `decode` methods using greedy, exhaustive, top, and beam decoding strategies.
-* Reference: [`DSUtils`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/DSUtils.java)
+* Reference: [`DSUtils`](../tree/master/src/main/java/edu/emory/mathcs/cs325/utils/DSUtils.java).
+
+## Unit Test
+
+* Test your decoding strategies using [`TaggerTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/tagger/TaggerTest.java)
