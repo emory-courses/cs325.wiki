@@ -5,5 +5,5 @@ Given the following 3 sentences consisting of `word/tag` pairs, create the prior
 ```
 John/noun   is/aux    studying/verb  with/prep  Mary/noun
 Mary/noun   does/aux  not/adv   like/verb  studying/noun
-Susan/noun  is/verb   also/adv  like/verb  Mary/noun
+Susan/noun  is/verb   also/adv  like/prep  Mary/noun
 ```
