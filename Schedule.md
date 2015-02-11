@@ -8,7 +8,7 @@
 |02/02| [N-gram applications](http://mathcs.emory.edu/~choi/courses/cs325/slides/ngram_applications.pdf) | | [hw 1](Homework-1) |
 |02/04| [Naive Bayes Classification](http://mathcs.emory.edu/~choi/courses/cs325/slides/supervised_learning.pdf) | [ex](Naive-Bayes-Classification) | [quiz 3](Naive-Bayes-Classification) |
 |02/09| [Decoding strategies](http://mathcs.emory.edu/~choi/courses/cs325/slides/decoding_strategies.pdf) | [ex](Decoding-Strategies) | |
-|02/11| [Hidden Markov model]() | | [quiz 4]() | 
+|02/11| [Hidden Markov model]() | | [quiz 4](Decoding-Strategies#quiz) | 
 |02/16| [Viterbi algorithm]() | | [hw 2]() |
 |02/18| [Vector space model]() |  | [quiz 5]() | 
 |02/23| [Logistic regression]() | | | 
