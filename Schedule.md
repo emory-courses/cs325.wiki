@@ -2,7 +2,7 @@
 |:---:|---|---|---|
 |01/14| [Introduction](http://mathcs.emory.edu/~choi/courses/cs325/slides/introduction.pdf) | [ex](Getting-Started) | [quiz0](Getting-Started#quiz) |
 |01/19| Martin Luther King day | | |
-|01/21| [Maximum likelihood estimation](http://mathcs.emory.edu/~choi/courses/cs325/slides/maximum_likelihood_estimation.pdf) | [ex](Maximum-Likelihood-Estimation) | [quiz 1](Maximum-Likelihood-Estimation#quiz) |
+|01/21| [Maximum likelihood estimation](http://mathcs.emory.edu/~choi/courses/cs325/slides/maximum_likelihood_estimation.pdf) | [ex](Maximum-Likelihood-Estimation) | [quiz 1](Maximum-Likelihood-Estimation#quiz), [sol](http://mathcs.emory.edu/~choi/courses/cs325/quizzes/quiz1.pdf)  |
 |01/26| [Probabilistic models](http://mathcs.emory.edu/~choi/courses/cs325/slides/smoothing_backoff_interpolation.pdf) | [ex](Probabilistic Models) | |
 |01/28| [Sequence likelihood](http://mathcs.emory.edu/~choi/courses/cs325/slides/word_segmentation.pdf) | [ex](Sequence-Likelihood) | [quiz 2](Sequence-Likelihood#quiz) |
 |02/02| [N-gram applications](http://mathcs.emory.edu/~choi/courses/cs325/slides/ngram_applications.pdf) | | [hw 1](Homework-1) |
