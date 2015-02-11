@@ -4,7 +4,7 @@
 |01/19| Martin Luther King day | | |
 |01/21| [Maximum likelihood estimation](http://mathcs.emory.edu/~choi/courses/cs325/slides/maximum_likelihood_estimation.pdf) | [ex](Maximum-Likelihood-Estimation) | [quiz 1](Maximum-Likelihood-Estimation#quiz) |
 |01/26| [Probabilistic models](http://mathcs.emory.edu/~choi/courses/cs325/slides/smoothing_backoff_interpolation.pdf) | [ex](Probabilistic Models) | |
-|01/28| [Sequence likelihood](http://mathcs.emory.edu/~choi/courses/cs325/slides/word_segmentation.pdf) | [ex](Sequence-Likelihood) | [quiz 2](Word-Segmentation#quiz) |
+|01/28| [Sequence likelihood](http://mathcs.emory.edu/~choi/courses/cs325/slides/word_segmentation.pdf) | [ex](Sequence-Likelihood) | [quiz 2](Sequence-Likelihood#quiz) |
 |02/02| [N-gram applications](http://mathcs.emory.edu/~choi/courses/cs325/slides/ngram_applications.pdf) | | [hw 1](Homework-1) |
 |02/04| [Naive Bayes Classification](http://mathcs.emory.edu/~choi/courses/cs325/slides/supervised_learning.pdf) | [ex](Naive-Bayes-Classification) | [quiz 3](Naive-Bayes-Classification) |
 |02/09| [Decoding strategies](http://mathcs.emory.edu/~choi/courses/cs325/slides/decoding_strategies.pdf) | [ex](Decoding-Strategies) | |
