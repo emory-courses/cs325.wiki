@@ -29,3 +29,7 @@
 ## Unit Test
 
 * Test your decoding strategies using [`TaggerTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/tagger/TaggerTest.java).
+
+## Quiz
+
+* Complete the [`TopKTagger`](../tree/master/src/main/java/edu/emory/mathcs/cs325/tagger/TopKTagger.java) class such that it considers the top-_k_ highest probable predictions at each state.  Run your `TopKTagger` using [`TaggerTest`](../tree/master/src/test/java/edu/emory/mathcs/cs325/tagger/TaggerTest.java), where `k = 3`.  Submit your code and the results from `TaggerTest`.
