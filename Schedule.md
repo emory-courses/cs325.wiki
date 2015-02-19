@@ -10,7 +10,7 @@
 |02/09| [Decoding strategies](http://mathcs.emory.edu/~choi/courses/cs325/slides/decoding_strategies.pdf) | [ex](Decoding-Strategies) | |
 |02/11| [Hidden Markov model](http://mathcs.emory.edu/~choi/courses/cs325/slides/hidden_markov_model.pdf) | | [quiz 4](Decoding-Strategies#quiz) | 
 |02/16| [Viterbi algorithm](http://mathcs.emory.edu/~choi/courses/cs325/slides/viterbi_algorithm.pdf) | | [hw 2](Homework-2) |
-|02/18| [Logistic regression]() | [ex](Logistic-Regression)  | [quiz 5](Logistic-Regression#quiz) | 
+|02/18| [Logistic regression](http://mathcs.emory.edu/~choi/courses/cs325/slides/logistic_regression.pdf) | [ex](Logistic-Regression)  | [quiz 5](Logistic-Regression#quiz) | 
 |02/23| [Gradient descent]() | | | 
 |02/25| [feature extraction]() | ||
 |03/02| [Review session]() | | |
