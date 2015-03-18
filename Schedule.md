@@ -18,7 +18,7 @@
 |03/09| Spring break | | |
 |03/11| Spring break | | |
 |03/16| [Midterm review](http://mathcs.emory.edu/~choi/courses/cs325/exams/midterm-15s-sol.pdf) | ||
-|03/18| [Perceptron]() | []() | [quiz 6]() |
+|03/18| [Perceptron](http://mathcs.emory.edu/~choi/courses/cs325/slides/perceptron.pdf) | []() | [quiz 6]() |
 |03/23| [Regularization]() | | |
 |03/25| [Voting and averaging]() | | [quiz 7]() |
 |03/30| [Parameter optimization]() | | [hw 3]() |
