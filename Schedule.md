@@ -13,7 +13,7 @@
 |02/18| [Logistic regression](http://mathcs.emory.edu/~choi/courses/cs325/slides/logistic_regression.pdf) | [ex](Logistic-Regression)  | [quiz 5](Logistic-Regression#quiz) | 
 |02/23| [Feature representation](http://mathcs.emory.edu/~choi/courses/cs325/slides/feature_representation.pdf) | | | 
 |02/25| Snow day! | ||
-|03/02| [Review session]() | | |
+|03/02| [Review session](http://mathcs.emory.edu/~choi/courses/cs325/exams/midterm-15s-sol.pdf) | | |
 |03/04| **Midterm exam** | ||
 |03/09| Spring break | | |
 |03/11| Spring break | | |
