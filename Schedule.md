@@ -21,7 +21,7 @@
 |03/18| [Perceptron: binary](http://mathcs.emory.edu/~choi/courses/cs325/slides/perceptron.pdf) | | |
 |03/23| [Perceptron: multi](http://mathcs.emory.edu/~choi/courses/cs325/slides/perceptron.pdf) | | |
 |03/25| [Perceptron: averaging](http://mathcs.emory.edu/~choi/courses/cs325/slides/perceptron.pdf) | | [quiz 6](http://mathcs.emory.edu/~choi/courses/cs325/slides/perceptron.pdf) |
-|03/30| [Regularization]() | | [hw 3]() |
+|03/30| [Regularization]() | | [hw 3](Homework-3) |
 |04/01| [Vector similarities]() | []() | [quiz 8]() |
 |04/06| [_k_-Nearest neighbor Algorithm]() | |  |
 |04/08| [_k_-Means algorithm]() | |[quiz 9]()|
