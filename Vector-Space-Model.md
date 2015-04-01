@@ -20,3 +20,7 @@
    * Add a `Term` to the array with its ID and term frequency.
    * If `df` is true, increment the document frequency of the term in `term_list`.
  * Sort and return the array.
+
+## Quiz 7
+
+* Modify the [`toBagOfWords`] method so it returns both unigram and bigram terms.
