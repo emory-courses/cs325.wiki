@@ -6,7 +6,7 @@
 ## Bag of Words Model
 
 * Create a class [`VectorSpaceModel`](https://github.com/emory-courses/cs325/blob/master/src/main/java/edu/emory/mathcs/cs325/document/VectorSpaceModel.java).
-* Create a method `toBagOfWords`.
+* Define a method `toBagOfWords`.
  * `@param document`: a list of strings.
  * `@param df`: boolean.
  * Create a map whose keys and values are terms and their frequencies.
@@ -20,6 +20,20 @@
    * Add a `Term` to the array with its ID and term frequency.
    * If `df` is true, increment the document frequency of the term in `term_list`.
  * Sort and return the array.
+
+## Euclidean distance
+
+* Define a static method `getEuclideanDistance` under `VectorSpaceModel`.
+ * `@param d1` an array of terms.
+ * `@param d2` an array of terms.
+ * `@return` the Euclidean distance between `d1` and `d2`.
+
+## Cosine similarity
+
+* Define a static method `getCosineSimilarity` under `VectorSpaceModel`.
+ * `@param d1` an array of terms.
+ * `@param d2` an array of terms.
+ * `@return` the cosine similarity between `d1` and `d2`.
 
 ## Quiz 7
 
