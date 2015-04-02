@@ -22,7 +22,7 @@
 |03/23| [Perceptron: multi](http://mathcs.emory.edu/~choi/courses/cs325/slides/perceptron.pdf) | | |
 |03/25| [Perceptron: averaging](http://mathcs.emory.edu/~choi/courses/cs325/slides/perceptron.pdf) | | [quiz 6](http://mathcs.emory.edu/~choi/courses/cs325/slides/perceptron.pdf) |
 |03/30| [Named entity recognition](http://mathcs.emory.edu/~choi/courses/cs325/slides/perceptron.pdf) | | [hw 3](Homework-3) |
-|04/01| [Vector similarities](http://mathcs.emory.edu/~choi/courses/cs325/slides/vector_space_model.pdf) | [ex](Vector-Space-Model) | [quiz 7](Vector-Space-Model#quiz) |
+|04/01| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs325/slides/vector_space_models.pdf) | [ex](Vector-Space-Model) | [quiz 7](Vector-Space-Model#quiz) |
 |04/06| [_k_-Nearest neighbor Algorithm]() | |  |
 |04/08| [_k_-Means algorithm]() | |[quiz 8]()|
 |04/13| [Document categorization]() | | [hw 4]() |
