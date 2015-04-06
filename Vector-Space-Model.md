@@ -35,6 +35,11 @@
  * `@param d2` an array of terms.
  * `@return` the cosine similarity between `d1` and `d2`.
 
+## Stop-word Generator
+
+* Download [train-docs.zip](http://www.mathcs.emory.edu/~choi/courses/cs325/dat/train-docs.zip).
+* Download the [`StopWordsGenerator`](../tree/master/src/main/java/edu/emory/mathcs/cs325/document/StopWordsGenerator.java) class and put it under `document`.
+
 ## Quiz 7
 
 * Modify the [`toBagOfWords`] method so it returns both unigram and bigram terms.
