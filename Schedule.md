@@ -25,7 +25,7 @@
 |04/01| [Vector Space Models](http://mathcs.emory.edu/~choi/courses/cs325/slides/vector_space_models.pdf) | [ex](Vector-Space-Model) | [quiz 7](Vector-Space-Model#quiz) |
 |04/06| [_k_-Nearest neighbor Algorithm](http://mathcs.emory.edu/~choi/courses/cs325/slides/vector_space_models.pdf) | |  |
 |04/08| [_k_-Means algorithm](http://mathcs.emory.edu/~choi/courses/cs325/slides/vector_space_models.pdf) | |
-|04/13| [Document categorization]() | | [hw 4]() |
+|04/13| [Document categorization]() | | [hw 4](Homework-4) |
 |04/15| [Distributional semantics]() | | [quiz 9]() |
 |04/20| [Latent semantic analysis]() | ||
 |04/22| [Guest lecture]()  | ||
