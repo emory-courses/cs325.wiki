@@ -5,4 +5,8 @@
 * Download the [`LatentSemanticAnalysis`](../tree/master/src/main/java/edu/emory/mathcs/cs325/semantics/LatentSemanticAnalysis.java) and put it under `semantics`.
 * Define a method `getTopSimilarTerms(String term, int k)` that returns the top-`k` most similar terms of the specific `term`.
  * Measure the cosine similarity between `term` and each term in `td_matrix`, and score them in `List<ObjectDoublePair<String>>`.
- * Sort the list in reverse order and return the top-`k` items.
+ * Sort the list in reverse order and return the top-`k` terms.
+
+## Word-Embeddings
+
+* Download the 
