@@ -7,6 +7,6 @@
  * Measure the cosine similarity between `term` and each term in `td_matrix`, and score them in `List<ObjectDoublePair<String>>`.
  * Sort the list in reverse order and return the top-`k` terms.
 
-## Word-Embeddings
+## Quiz
 
-* Download the 
+* Compare the results of the top similar terms using TFIDF and bag-of-words.  Give at least five examples.
