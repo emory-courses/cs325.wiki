@@ -10,3 +10,4 @@
 ## Quiz
 
 * Compare the results of the top similar terms using TF-IDF and bag-of-words.  Give at least five examples.
+* Use this data: [`clustering`]*http://www.mathcs.emory.edu/%7Echoi/courses/cs325/dat/clustering.zip).
