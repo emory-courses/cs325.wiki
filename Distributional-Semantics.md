@@ -9,4 +9,4 @@
 
 ## Quiz
 
-* Compare the results of the top similar terms using TFIDF and bag-of-words.  Give at least five examples.
+* Compare the results of the top similar terms using TF-IDF and bag-of-words.  Give at least five examples.
