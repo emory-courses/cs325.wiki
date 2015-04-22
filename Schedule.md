@@ -28,6 +28,6 @@
 |04/13| [Document categorization](http://mathcs.emory.edu/~choi/courses/cs325/slides/vector_space_models.pdf) | | [hw 4](Homework-4) |
 |04/15| [Distributional semantics](http://mathcs.emory.edu/~choi/courses/cs325/slides/distributional_semantics.pdf) | [ex](Distributional-Semantics) | [quiz 8](Distributional-Semantics) |
 |04/20| [Guest lecture]() | ||
-|04/22| [Neural network]()  | ||
+|04/22| [Neural networks](http://mathcs.emory.edu/~choi/courses/cs325/slides/neural_networks.pdf)  | ||
 |04/27| [Review session]() | | |
 |05/01| **Final exam** | ||
